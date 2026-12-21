@@ -17,22 +17,5 @@ iframe{display:block;width:100%;height:100%;border:0}
 </head>
 <body>
 <iframe src="https://script.google.com/macros/s/AKfycbyHs5dOwTVtAPmGVpIUTBWnXRMOFh0-fmeMIrR6gmHkYJugbZn2-hG8-oIIZULdaaR2/exec" allow="clipboard-write; fullscreen" title="Leveling"></iframe>
-<div id="fs" hidden></div>
-<script>
-// Sentuhan pertama mengaktifkan layar penuh (hanya di layar sentuh)
-(function(){
-  var o = document.getElementById('fs'), r = document.documentElement;
-  if (!r.requestFullscreen || !matchMedia('(pointer: coarse)').matches) return;
-  o.style.cssText = 'position:fixed;inset:0;z-index:9';
-  o.hidden = false;
-  o.addEventListener('click', function(){
-    r.requestFullscreen({navigationUI:'hide'}).catch(function(){});
-    o.hidden = true;
-  });
-  document.addEventListener('fullscreenchange', function(){
-    o.hidden = !!document.fullscreenElement;
-  });
-})();
-</script>
 </body>
 </html>
