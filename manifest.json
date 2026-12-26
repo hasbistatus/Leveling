@@ -1,6 +1,6 @@
 {
-  "name": "Leveling",
-  "short_name": "Leveling",
+  "name": "Life System",
+  "short_name": "Life System",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
